@@ -23,5 +23,5 @@ Suggests:
 License: CC BY 4.0
 Encoding: UTF-8
 LazyData: true
-URL: https://github.com/waldronbios2/session10
+URL: https://waldronbios2.github.io/session10/
 VignetteBuilder: knitr
